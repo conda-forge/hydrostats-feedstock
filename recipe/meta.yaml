@@ -1,13 +1,13 @@
 {% set name = "hydrostats" %}
-{% set version = "1.0.0" %}
+{% set version = "2.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: db699e9a198e724e4f663a1cdad08afe04fb63dcade429d00c96af5d6ddb29ba
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 82659cfb05db2fed922fdefa3eb9661191410c081a899498c0cd9cce8b6907c8
 
 build:
   noarch: python
