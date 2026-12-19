@@ -1,5 +1,5 @@
 {% set name = "hydrostats" %}
-{% set version = "2.0.0" %}
+{% set version = "2.0.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 82659cfb05db2fed922fdefa3eb9661191410c081a899498c0cd9cce8b6907c8
+  sha256: 61c74abfde6991f735ba5d7473c1ad87daaaec2f693ee0cc61109f085ab93308
 
 build:
   noarch: python
